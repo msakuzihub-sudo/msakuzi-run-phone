@@ -1,0 +1,6 @@
+{
+  "name": "SimuRun",
+  "description": "Mfumo wa kuendesha na kujaribu apps za simu kwenye kompyuta yako.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
