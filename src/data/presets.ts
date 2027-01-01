@@ -9,6 +9,9 @@ import {
   WalletTx,
   WallpaperOption,
 } from '../types/emulator';
+import wallpaperCoastalDusk from '../assets/images/wallpaper_coastal_dusk_1798738346898.jpg';
+import wallpaperKilimanjaroMist from '../assets/images/wallpaper_kilimanjaro_mist_1798738347393.jpg';
+import wallpaperGeometricSlate from '../assets/images/wallpaper_geometric_slate_1798738349124.jpg';
 
 export const ANDROID_VERSIONS: AndroidVersionOption[] = [
   {
@@ -103,21 +106,21 @@ export const WALLPAPERS: WallpaperOption[] = [
     id: 'coastal-dusk',
     label: 'Coastal Dusk',
     subtitle: 'Indian Ocean Horizon',
-    src: '/src/assets/images/wallpaper_coastal_dusk_1798738346898.jpg',
+    src: wallpaperCoastalDusk,
     fallbackGradient: 'linear-gradient(180deg, #1E293B 0%, #334155 45%, #B47864 62%, #0F2F3A 100%)',
   },
   {
     id: 'kilimanjaro-mist',
     label: 'Kilimanjaro Dawn',
     subtitle: 'Highland Mist',
-    src: '/src/assets/images/wallpaper_kilimanjaro_mist_1798738347393.jpg',
+    src: wallpaperKilimanjaroMist,
     fallbackGradient: 'linear-gradient(180deg, #475569 0%, #CBD5E1 48%, #0F172A 62%, #1E293B 100%)',
   },
   {
     id: 'geometric-slate',
     label: 'Geometric Slate',
     subtitle: 'Dark Ribbon Curves',
-    src: '/src/assets/images/wallpaper_geometric_slate_1798738349124.jpg',
+    src: wallpaperGeometricSlate,
     fallbackGradient: 'linear-gradient(135deg, #111827 0%, #1F2937 50%, #0F766E 100%)',
   },
 ];
